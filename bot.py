@@ -11,7 +11,7 @@ def main():
     while True:
         timestamp = datetime.datetime.now().strftime("%Y-%m-%d %H:%M:%S")
         logging.info(f"Привет, Error ! (Время: {timestamp})")
-        time.sleep(60) # Пауза на 60 секунд (1 минута)
+        time.sleep(60) # Пауза на 60 секунд (1 минута) comment
 
 if __name__ == "__main__":
     try:
